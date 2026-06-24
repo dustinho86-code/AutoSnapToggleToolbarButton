@@ -1,0 +1,6 @@
+name "AutoSnapToggle"
+version 1.0
+extract to "$temp\AutoSnapToggleInstaller"
+run "AutoSnapToggle_Install.ms"
+drop "AutoSnapToggle_Install.ms"
+clear temp
